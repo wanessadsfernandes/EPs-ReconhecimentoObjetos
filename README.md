@@ -12,10 +12,10 @@ Tudo do EP1 está na pasta [`EP1/`](EP1/). O notebook [`EP1_base_de_imagens.ipyn
 |---|---|
 | Classes | caneca, chave, escova de dente, relógio, tênis |
 | Objetos por classe | 3 |
-| Fundos por objeto | 3 |
+| Fundos | 1 por objeto, 3 diferentes por classe (orientação da professora) |
 | Iluminações por objeto | 4 = {dentro de casa, fora de casa} × {de dia, de noite} |
 | Repetições por situação | 3 |
-| Total planejado | 540 imagens (108 por classe) |
+| Total planejado | 180 imagens (36 por classe) |
 
 ### Estrutura
 
@@ -23,16 +23,16 @@ Tudo do EP1 está na pasta [`EP1/`](EP1/). O notebook [`EP1_base_de_imagens.ipyn
 EP1/
   EP1_base_de_imagens.ipynb
   dados/{classe}/{classe}_{objeto}_{fundo}_{local}_{periodo}_{repeticao}.jpg
-  metadados/metadados.csv     uma linha por imagem planejada (classe, objeto, fundo, iluminação, repetição)
+  metadados/metadados.csv     planejamento: uma linha por imagem prevista (classe, objeto, iluminação, repetição)
   metadados/classes.csv       descrição das classes
   metadados/objetos.csv       descrição de cada objeto
-  metadados/fundos.csv        descrição de cada fundo
+  metadados/fundos.csv        descrição de cada fundo usado
   metadados/iluminacoes.csv   descrição de cada iluminação
 ```
 
 Exemplo: `caneca_o01_f1_dentro_noite_r2.jpg` é a caneca 1, fundo 1, dentro de casa, à noite, repetição 2.
 
-Para adicionar fotos, basta salvá-las em `EP1/dados/{classe}/` com o nome no padrão e executar o notebook de novo; ele confere quais imagens planejadas já existem. Objetos e fundos novos devem ser descritos em `objetos.csv` e `fundos.csv`.
+Para adicionar fotos, basta salvá-las em `EP1/dados/{classe}/` com o nome no padrão e executar o notebook de novo; ele confere quais imagens planejadas já existem. Objetos e fundos novos devem ser descritos em `objetos.csv` e `fundos.csv`; o notebook avisa se faltar a descrição de um fundo ou se algum nome de arquivo estiver fora do padrão.
 
 ### Como executar o notebook
 
