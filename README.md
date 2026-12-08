@@ -37,4 +37,7 @@ Exemplo: `caneca_o01_f1_dentro_noite_r2.jpg` é a caneca 1, fundo 1, dentro de c
 2. Se for um objeto ou fundo novo, descreva-o em `metadados/objetos.csv` ou `metadados/fundos.csv`.
 3. Rode `python scripts/gerar_metadados.py` e execute o notebook de novo.
 
-Requisitos: Python 3 com `numpy`, `pandas`, `matplotlib`, `pillow` e `jupyter`.
+### Como executar o notebook
+
+- **Jupyter local:** abrir `EP1_base_de_imagens.ipynb` na raiz do repositório (requer `numpy`, `pandas`, `matplotlib` e `pillow`).
+- **[try-jupyter](https://jupyter.org/try-jupyter/) (navegador):** compactar as pastas `dados/` e `metadados/` em `EP1_dados.zip`, enviar o zip e o notebook pelo botão de upload e executar todas as células.
