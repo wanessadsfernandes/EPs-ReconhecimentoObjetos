@@ -1,4 +1,5 @@
 fundo_id,descricao
 f1,"Toalha felpuda branca com listras azuis, amarelas e vermelhas"
-f2,Piso cinza liso
-f3,Mesa de madeira envernizada
+f2,Piso cinza liso (dentro de casa)
+f3,Piso cinza mesclado com pequenos furos (área externa)
+f4,Mesa de madeira envernizada
