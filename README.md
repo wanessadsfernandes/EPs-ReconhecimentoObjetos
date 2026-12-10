@@ -32,6 +32,8 @@ EP1/
 
 Exemplo: `caneca_o01_f1_dentro_noite_r2.jpg` é a caneca 1, fundo 1, dentro de casa, à noite, repetição 2.
 
+Todas as imagens são quadradas (recortadas no centro da foto original, que mantém o objeto centralizado).
+
 Para adicionar fotos, basta salvá-las em `EP1/dados/{classe}/` com o nome no padrão e executar o notebook de novo; ele confere quais imagens planejadas já existem. Objetos e fundos novos devem ser descritos em `objetos.csv` e `fundos.csv`; o notebook avisa se faltar a descrição de um fundo ou se algum nome de arquivo estiver fora do padrão.
 
 ### Como executar o notebook
