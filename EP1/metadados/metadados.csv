@@ -8,6 +8,10 @@ caneca_o02_f5_dentro_noite_r1.jpg,caneca,o02,f5,dentro,noite,dentro_noite,r1,960
 caneca_o02_f6_fora_noite_r1.jpg,caneca,o02,f6,fora,noite,fora_noite,r1,960,960,94156
 caneca_o02_f7_fora_dia_r1.jpg,caneca,o02,f7,fora,dia,fora_dia,r1,960,960,191613
 caneca_o03_f9_fora_dia_r1.jpg,caneca,o03,f9,fora,dia,fora_dia,r1,960,960,403417
+caneca_o04_f12_dentro_dia_r1.jpg,caneca,o04,f12,dentro,dia,dentro_dia,r1,4096,1880,3209900
+caneca_o04_f12_dentro_noite_r1.jpg,caneca,o04,f12,dentro,noite,dentro_noite,r1,4096,1880,2332450
+caneca_o04_f12_fora_dia_r1.jpg,caneca,o04,f12,fora,dia,fora_dia,r1,4096,1880,2564844
+caneca_o04_f12_fora_noite_r1.jpg,caneca,o04,f12,fora,noite,fora_noite,r1,4096,1880,1304983
 chave_o01_f1_dentro_noite_r1.jpg,chave,o01,f1,dentro,noite,dentro_noite,r1,960,960,407097
 chave_o01_f1_fora_noite_r1.jpg,chave,o01,f1,fora,noite,fora_noite,r1,960,960,62709
 chave_o01_f2_dentro_dia_r1.jpg,chave,o01,f2,dentro,dia,dentro_dia,r1,960,960,312527
@@ -19,6 +23,10 @@ chave_o02_f7_fora_dia_r1.jpg,chave,o02,f7,fora,dia,fora_dia,r1,960,960,257940
 chave_o03_f10_fora_dia_r1.jpg,chave,o03,f10,fora,dia,fora_dia,r1,960,960,608864
 chave_o03_f11_dentro_dia_r1.jpg,chave,o03,f11,dentro,dia,dentro_dia,r1,960,960,317424
 chave_o03_f11_dentro_noite_r1.jpg,chave,o03,f11,dentro,noite,dentro_noite,r1,960,960,92413
+chave_o04_f12_dentro_dia_r1.jpg,chave,o04,f12,dentro,dia,dentro_dia,r1,1880,4096,3232811
+chave_o04_f12_dentro_noite_r1.jpg,chave,o04,f12,dentro,noite,dentro_noite,r1,4096,1880,2330637
+chave_o04_f12_fora_dia_r1.jpg,chave,o04,f12,fora,dia,fora_dia,r1,4096,1880,2639082
+chave_o04_f12_fora_noite_r1.jpg,chave,o04,f12,fora,noite,fora_noite,r1,4096,1880,1820771
 escova_o01_f1_dentro_noite_r1.jpg,escova,o01,f1,dentro,noite,dentro_noite,r1,960,960,544236
 escova_o01_f1_fora_noite_r1.jpg,escova,o01,f1,fora,noite,fora_noite,r1,960,960,33228
 escova_o01_f2_dentro_dia_r1.jpg,escova,o01,f2,dentro,dia,dentro_dia,r1,960,960,292834
@@ -29,6 +37,10 @@ escova_o02_f6_fora_noite_r1.jpg,escova,o02,f6,fora,noite,fora_noite,r1,960,960,3
 escova_o02_f7_fora_dia_r1.jpg,escova,o02,f7,fora,dia,fora_dia,r1,960,960,318942
 escova_o03_f11_dentro_dia_r1.jpg,escova,o03,f11,dentro,dia,dentro_dia,r1,960,960,232222
 escova_o03_f11_dentro_noite_r1.jpg,escova,o03,f11,dentro,noite,dentro_noite,r1,960,960,128614
+escova_o04_f12_dentro_dia_r1.jpg,escova,o04,f12,dentro,dia,dentro_dia,r1,1880,4096,3644450
+escova_o04_f12_dentro_noite_r1.jpg,escova,o04,f12,dentro,noite,dentro_noite,r1,4096,1880,3056730
+escova_o04_f12_fora_dia_r1.jpg,escova,o04,f12,fora,dia,fora_dia,r1,1880,4096,3295713
+escova_o04_f12_fora_noite_r1.jpg,escova,o04,f12,fora,noite,fora_noite,r1,1880,4096,1882915
 relogio_o01_f1_dentro_noite_r1.jpg,relogio,o01,f1,dentro,noite,dentro_noite,r1,960,960,455630
 relogio_o01_f1_fora_noite_r1.jpg,relogio,o01,f1,fora,noite,fora_noite,r1,960,960,55874
 relogio_o01_f2_dentro_dia_r1.jpg,relogio,o01,f2,dentro,dia,dentro_dia,r1,960,960,324275
@@ -51,3 +63,7 @@ tenis_o01_f7_fora_dia_r1.jpg,tenis,o01,f7,fora,dia,fora_dia,r1,960,960,238273
 tenis_o02_f11_dentro_dia_r1.jpg,tenis,o02,f11,dentro,dia,dentro_dia,r1,960,960,247148
 tenis_o02_f11_dentro_noite_r1.jpg,tenis,o02,f11,dentro,noite,dentro_noite,r1,960,960,146992
 tenis_o02_f9_fora_dia_r1.jpg,tenis,o02,f9,fora,dia,fora_dia,r1,960,960,407014
+tenis_o03_f12_dentro_dia_r1.jpg,tenis,o03,f12,dentro,dia,dentro_dia,r1,1880,4096,3350629
+tenis_o03_f12_dentro_noite_r1.jpg,tenis,o03,f12,dentro,noite,dentro_noite,r1,4096,1880,2751601
+tenis_o03_f12_fora_dia_r1.jpg,tenis,o03,f12,fora,dia,fora_dia,r1,4096,1880,2616593
+tenis_o03_f12_fora_noite_r1.jpg,tenis,o03,f12,fora,noite,fora_noite,r1,1880,4096,1889824

@@ -2,15 +2,19 @@ classe,objeto_id,descricao
 caneca,o01,Caneca preta com estampa colorida
 caneca,o02,Caneca branca e bege do Ursinho Pooh
 caneca,o03,Caneca de vidro em formato de caveira
+caneca,o04,Caneca branca com alça preta
 chave,o01,Chave prateada pequena com gravação BF
 chave,o02,Chave prateada com gravação Stam
 chave,o03,Chave prateada com cabeça vermelha
+chave,o04,Chave de cabeça quadrada com furo
 escova,o01,Escova verde e branca
 escova,o02,Escova branca e azul
 escova,o03,Escova preta e azul
+escova,o04,Escova dobrável verde e branca
 relogio,o01,Relógio dourado com mostrador retangular
 relogio,o02,Relógio dourado com mostrador do Snoopy
 relogio,o03,Smartwatch com pulseira de silicone preta
 relogio,o04,Smartwatch com pulseira de nylon preta
 tenis,o01,Tênis branco e cinza
 tenis,o02,Tênis preto com sola bege
+tenis,o03,Tênis cinza com sola branca
