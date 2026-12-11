@@ -1,8 +1,12 @@
 fundo_id,descricao
-f1,"Toalha felpuda branca com listras azuis, amarelas e vermelhas"
-f2,Piso cinza liso (dentro de casa)
-f3,Piso cinza mesclado com pequenos furos (área externa)
-f4,Superfície de madeira envernizada (dentro de casa)
-f5,Tapete felpudo rosado (dentro de casa)
-f6,Piso de ladrilhos quadrados (área externa)
-f7,Deck de tábuas de madeira (área externa)
+f1,Toalha branca listrada
+f2,Piso cinza liso
+f3,Piso cinza mesclado
+f4,Madeira envernizada
+f5,Tapete rosa felpudo
+f6,Piso de ladrilhos
+f7,Deck de madeira
+f8,Tecido trançado
+f9,Calçada de concreto com musgo
+f10,Calçamento de pedras
+f11,Porcelanato cinza-claro

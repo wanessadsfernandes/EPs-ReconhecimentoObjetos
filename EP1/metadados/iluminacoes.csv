@@ -1,5 +1,5 @@
 iluminacao_id,local,periodo,descricao
-fora_dia,fora,dia,"Fora de casa, de dia: luz natural"
-fora_noite,fora,noite,"Fora de casa, à noite: pouca luz, sem iluminação direta"
-dentro_dia,dentro,dia,"Dentro de casa, de dia: luz natural entrando pela janela"
-dentro_noite,dentro,noite,"Dentro de casa, à noite: luz artificial (lâmpada)"
+fora_dia,fora,dia,"Fora de casa, de dia (luz natural)"
+fora_noite,fora,noite,"Fora de casa, à noite (pouca luz)"
+dentro_dia,dentro,dia,"Dentro de casa, de dia (luz natural da janela)"
+dentro_noite,dentro,noite,"Dentro de casa, à noite (luz artificial)"
