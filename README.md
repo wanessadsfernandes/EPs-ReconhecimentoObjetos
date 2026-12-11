@@ -17,7 +17,6 @@ O material do EP1 está na pasta [`EP1/`](EP1/). O notebook [`EP1_base_de_imagen
 | Fundos | Pelo menos 3 diferentes por classe (cada objeto pode ter um fundo próprio, conforme orientação da professora) |
 | Iluminações por objeto | 4: {dentro de casa, fora de casa} × {de dia, de noite} |
 | Repetições | 3 fotos de cada situação |
-| Meta | 180 imagens (36 por classe) |
 
 ### Organização dos arquivos
 
